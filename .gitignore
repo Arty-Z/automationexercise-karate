@@ -1,0 +1,21 @@
+# Ignore Maven build files
+target/
+*.class
+
+# Ignore IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore Karate reports (optional - uncomment if you don't want to commit reports)
+# karate-reports/
